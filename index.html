@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O‘zbekiston Biznesi Uchun 17 Ta Namunaviy Veb-Sayt Ko‘rgazmasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4338ca;
+      --primary-hover: #3730a3;
+      --primary-light: #e0e7ff;
+      --dark: #0f172a;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border: #e2e8f0;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 20px 35px -5px rgba(15, 23, 42, 0.12), 0 10px 15px -5px rgba(15, 23, 42, 0.06);
+      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER */
+    .top-bar {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--dark);
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, #4338ca, #6366f1);
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .stats-pill {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 6px 16px;
+      border-radius: 999px;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 70px 0 50px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.12), transparent 70%);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: #e0e7ff;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-title {
+      font-size: 2.75rem;
+      font-weight: 800;
+      color: var(--dark);
+      line-height: 1.2;
+      margin-bottom: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-desc {
+      max-width: 760px;
+      margin: 0 auto 36px;
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .specs-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .spec-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .spec-item span.icon {
+      color: #10b981;
+    }
+
+    /* GALLERY GRID */
+    .gallery-section {
+      padding: 30px 0 90px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .site-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .site-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: #cbd5e1;
+    }
+
+    .card-thumb-wrap {
+      width: 100%;
+      height: 220px;
+      background: #f1f5f9;
+      overflow: hidden;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.4s ease;
+    }
+
+    .site-card:hover .card-thumb {
+      transform: scale(1.04);
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #ffffff;
+      backdrop-filter: blur(6px);
+      letter-spacing: 0.03em;
+    }
+
+    .card-num {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--dark);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-desc {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 24px;
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .tech-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #64748b;
+      background: #f1f5f9;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .btn-view {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--primary);
+      padding: 10px 18px;
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .btn-view:hover {
+      background: var(--primary-hover);
+      gap: 10px;
+    }
+
+    /* FOOTER */
+    .main-footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 60px 0 30px;
+      border-top: 1px solid #1e293b;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #1e293b;
+      margin-bottom: 30px;
+    }
+
+    .footer-brand h3 {
+      font-size: 1.25rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.88rem;
+    }
+
+    .notice-chip {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1080px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero-title {
+        font-size: 2rem;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-top,
+      .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="brand-logo">
+        <span class="brand-badge">UI/UX KO‘RGAZMA</span>
+        <span>Namunaviy Saytlar To‘plami</span>
+      </div>
+      <div class="stats-pill">
+        Jami: 17 ta to‘liq veb-sayt
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">Professional UI Shablonlar</span>
+      <h1 class="hero-title">O‘zbekiston Biznesi Uchun 17 Ta Zamonaviy Veb-Sayt</h1>
+      <p class="hero-desc">
+        Har bir sayt o‘z sohasi talablariga mos noyob dizayn, 100% toza o‘zbek tili, 
+        qulay tipografika, mobil moslashuvchanlik va sof HTML/CSS asosida ishlab chiqilgan.
+      </p>
+      <div class="specs-row">
+        <div class="spec-item"><span class="icon">✓</span> 100% O‘zbekcha (Lotin)</div>
+        <div class="spec-item"><span class="icon">✓</span> Sof HTML5 va Zamonaviy CSS3</div>
+        <div class="spec-item"><span class="icon">✓</span> JavaScript yoki Frameworqsiz</div>
+        <div class="spec-item"><span class="icon">✓</span> Desktop (1440px) va Mobil (390px) Moslashuvchan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <main class="gallery-section">
+    <div class="container">
+      <div class="gallery-grid">
+
+        <!-- 01 GROVER -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Texnika va Ijara</span>
+            <span class="card-num">#01</span>
+            <img class="card-thumb" src="saytlar/01-grover/skrinshotlar/desktop.png" alt="Grover sayti skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Grover</h2>
+            <p class="card-desc">
+              Texnika ijarasi va oylik obuna xizmati. Noutbuk, smartfon va kameralarni garovsiz, kafolatli ijaraga berish platformasi.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/01-grover/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 PRIMECRM -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">SaaS va CRM</span>
+            <span class="card-num">#02</span>
+            <img class="card-thumb" src="saytlar/02-primecrm/skrinshotlar/desktop.png" alt="PrimeCRM sayti skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">PrimeCRM</h2>
+            <p class="card-desc">
+              Biznes jarayonlarini avtomatlashtirish, mijozlar bazasi va savdo voronkasini qulay boshqarish uchun SaaS tizimi landing sahifasi.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/02-primecrm/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 UROMED -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Tibbiyot va Klinika</span>
+            <span class="card-num">#03</span>
+            <img class="card-thumb" src="saytlar/03-uromed/skrinshotlar/desktop.png" alt="uromed klinikasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">uromed</h2>
+            <p class="card-desc">
+              Zamonaviy urologiya va andrologiya klinikasi. Tajribali shifokorlar, aniq laboratoriya tahlillari va qabulga yozilish tizimi.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/03-uromed/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 MR.BYT -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Maishiy Xizmat</span>
+            <span class="card-num">#04</span>
+            <img class="card-thumb" src="saytlar/04-mrbyt/skrinshotlar/desktop.png" alt="Mr.Byt xizmati skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Mr.Byt</h2>
+            <p class="card-desc">
+              Uy ta’miri, santexnika, elektrik va maishiy texnika tuzatish xizmati. Kafolatli usta chaqirish va shaffof narxlar ro‘yxati.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/04-mrbyt/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05 DLEX -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Yuridik Xizmat</span>
+            <span class="card-num">#05</span>
+            <img class="card-thumb" src="saytlar/05-dlex/skrinshotlar/desktop.png" alt="Dlex yuridik kompaniyasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Dlex</h2>
+            <p class="card-desc">
+              Biznes va fuqarolar uchun yuridik konsalting hamda advokatlik byurosi. Sudda himoya, shartnomalar auditi va xalqaro huquq.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/05-dlex/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06 CRISP -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Restoran va Kafe</span>
+            <span class="card-num">#06</span>
+            <img class="card-thumb" src="saytlar/06-crisp/skrinshotlar/desktop.png" alt="Crisp kafe skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Crisp</h2>
+            <p class="card-desc">
+              Sog‘lom ovqatlanish, yangi salatlar, boul va smuzilar kafesi. Yangi tabiiy mahsulotlar va kaloriyasi hisoblangan menyu.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/06-crisp/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07 BEAUTYNESS -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Go‘zallik va SPA</span>
+            <span class="card-num">#07</span>
+            <img class="card-thumb" src="saytlar/07-beautyness/skrinshotlar/desktop.png" alt="Beautyness go‘zallik saloni skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Beautyness</h2>
+            <p class="card-desc">
+              Premium go‘zallik va estetik parvarish saloni. Sartaroshlik, kosmetologiya, manikyur va dam beruvchi SPA terapiyalari.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/07-beautyness/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08 BANK HOTEL -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Mehmonxona</span>
+            <span class="card-num">#08</span>
+            <img class="card-thumb" src="saytlar/08-bankhotel/skrinshotlar/desktop.png" alt="Bank Hotel mehmonxonasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Bank Hotel</h2>
+            <p class="card-desc">
+              Toshkent markazidagi shinam va hashamatli butik-mehmonxona. Konferensiya zallari, restoran va qulay xonalarni bron qilish.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/08-bankhotel/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 09 ORGANICK -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Eko Mahsulotlar</span>
+            <span class="card-num">#09</span>
+            <img class="card-thumb" src="saytlar/09-organick/skrinshotlar/desktop.png" alt="Organick do‘koni skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Organick</h2>
+            <p class="card-desc">
+              Tabiiy qishloq xo‘jaligi meva-sabzavotlari, asal va organik oziq-ovqat mahsulotlari do‘koni. 100% toza va kimyoviy qo‘shimchalarsiz.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/09-organick/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 FINSWEET -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Moliya va Audit</span>
+            <span class="card-num">#10</span>
+            <img class="card-thumb" src="saytlar/10-finsweet/skrinshotlar/desktop.png" alt="Finsweet konsalting skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Finsweet</h2>
+            <p class="card-desc">
+              Moliyaviy menejment, biznes rejalashtirish, buxgalteriya autsorsingi va investitsiya tahlillari bo‘yicha konsalting xizmati.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/10-finsweet/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11 RAYAL PARK -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Ko‘chmas Mulk</span>
+            <span class="card-num">#11</span>
+            <img class="card-thumb" src="saytlar/11-rayalpark/skrinshotlar/desktop.png" alt="Rayal Park turar-joy majmuasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Rayal Park</h2>
+            <p class="card-desc">
+              Premium darajadagi turar-joy majmuasi. Yashil hovli, yerosti avtoturargohi, bolalar maydonchasi va qulay xonadonlar loyihasi.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/11-rayalpark/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12 ROGER HAUS -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Qurilish va Arxitektura</span>
+            <span class="card-num">#12</span>
+            <img class="card-thumb" src="saytlar/12-rogerhaus/skrinshotlar/desktop.png" alt="Roger Haus loyihalash skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Roger Haus</h2>
+            <p class="card-desc">
+              Zamonaviy shahar tashqarisidagi kottejlar va hovlilar qurilishi. Yevropa me’morchiligi, energiya tejamkor texnologiyalar.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/12-rogerhaus/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13 ZERO DESIGN -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Dizayn Studiyasi</span>
+            <span class="card-num">#13</span>
+            <img class="card-thumb" src="saytlar/13-zerodesign/skrinshotlar/desktop.png" alt="Zero Design studiyasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Zero Design</h2>
+            <p class="card-desc">
+              Zamonaviy raqamli mahsulotlar, UI/UX dizayn, brending va vizual identifikatsiya yaratuvchi ijodiy dizayn studiyasi portfeli.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/13-zerodesign/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14 NOVA ARCHITECTS -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Arxitektura Byurosi</span>
+            <span class="card-num">#14</span>
+            <img class="card-thumb" src="saytlar/14-novaarchitects/skrinshotlar/desktop.png" alt="Nova Architects byurosi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Nova Architects</h2>
+            <p class="card-desc">
+              Shaharsozlik, jamoat binolari va mualliflik interyerlari bo‘yicha tajribali arxitektura byurosi. Xalqaro mukofotlar va loyihalar.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/14-novaarchitects/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15 SWIPE -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Fintech va Mobil Ilova</span>
+            <span class="card-num">#15</span>
+            <img class="card-thumb" src="saytlar/15-swipe/skrinshotlar/desktop.png" alt="Swipe ilovasi skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Swipe</h2>
+            <p class="card-desc">
+              Bir zumda kartadan kartaga o‘tkazmalar, keshbek va shaxsiy byudjet tahliliga ega fintex mobil ilovasi taqdimot sahifasi.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/15-swipe/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 16 GREEN SHOP -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">O‘simliklar va Floristika</span>
+            <span class="card-num">#16</span>
+            <img class="card-thumb" src="saytlar/16-greenshop/skrinshotlar/desktop.png" alt="Green Shop do‘koni skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Green Shop</h2>
+            <p class="card-desc">
+              Noyob xona gullari, sukulentlar, keramika tuvaklar va o‘simliklar parvarishi vositalari onlayn ekologik do‘koni.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/16-greenshop/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 17 CLEANING X -->
+        <article class="site-card">
+          <div class="card-thumb-wrap">
+            <span class="card-badge">Professional Tozalash</span>
+            <span class="card-num">#17</span>
+            <img class="card-thumb" src="saytlar/17-cleaningx/skrinshotlar/desktop.png" alt="Cleaning X xizmati skrinshoti" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h2 class="card-title">Cleaning X</h2>
+            <p class="card-desc">
+              Xonadonlar, ofislar va kottejlarni tozalash, shuningdek yumshoq mebellar va gilamlarni chuqur kimyoviy tozalash xizmati.
+            </p>
+            <div class="card-footer">
+              <span class="tech-tag">Sof HTML/CSS</span>
+              <a href="saytlar/17-cleaningx/index.html" class="btn-view">Ko‘rish →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>O‘zbekiston Sayt Shablonlari</h3>
+          <p>Har xil sohalardagi bizneslar uchun moslashtirilgan 17 ta to‘liq UI dizayn kolleksiyasi.</p>
+        </div>
+        <div class="notice-chip">Bu namunaviy dizayn</div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Barcha huquqlar himoyalangan. Namoyish maqsadida yaratilgan.</p>
+        <p>100% Sof HTML5 &amp; CSS3</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
