@@ -3,360 +3,839 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zero Design — Zamonaviy raqamli dizayn va brending studiyasi</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z'/></svg>">
+  <title>Zero Design — Raqamli mahsulotlar, interfeys va brending studiyasi</title>
+  <meta name="description" content="Zero Design — Toshkentdagi mustaqil dizayn studiyasi. Veb-saytlar, mobil ilovalar interfeysi, korporativ uslub va dizayn tizimlarini noldan ishlab chiqamiz.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'><rect width='24' height='24' rx='5' fill='%23161615'/><circle cx='12' cy='12' r='5.5' stroke='%23d44827' stroke-width='2.5'/></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- HEADER -->
-  <header class="header">
+  <header class="header" id="top">
     <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-circle">0</span>
-        <span class="logo-name">ZERO<span>DESIGN</span></span>
+      <a href="#hero" class="logo" aria-label="Zero Design bosh sahifasi">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <circle cx="12" cy="12" r="4.5"/>
+          </svg>
+        </span>
+        <span class="logo-name">Zero <span>Design</span></span>
       </a>
 
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
+      <button type="button" class="burger-btn" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menyuni ochish">
+        <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
 
-      <nav class="nav-menu">
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy menyu">
         <a href="#studiya" class="nav-link">Studiya</a>
         <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
         <a href="#portfolio" class="nav-link">Ishlarimiz</a>
         <a href="#jarayon" class="nav-link">Jarayon</a>
+        <a href="#hisoblagich" class="nav-link">Hisoblagich</a>
         <a href="#fikrlar" class="nav-link">Fikrlar</a>
         <a href="#loyiha" class="btn btn-primary nav-btn">Loyiha boshlash</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="studio-badge">⚡ Ijodiy dizayn laboratoriyasi</div>
-        <h1 class="hero-title">Raqamli mahsulotlarga jon va o‘ziga xoslik bag‘ishlaymiz</h1>
-        <p class="hero-desc">
-          Zero Design — startaplar va rivojlanayotgan brendlar uchun esda qolarli brending, qulay UI/UX interfeyslar va zamonaviy veb-saytlar yaratuvchi erkin dizayn studiyasi.
-        </p>
-        <div class="hero-actions">
-          <a href="#portfolio" class="btn btn-primary btn-lg">Portfolioni ko‘rish</a>
-          <a href="#loyiha" class="btn btn-outline-light btn-lg">Loyihani muhokama qilish</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <span class="s-val">60+</span>
-            <span class="s-lbl">Yakunlangan loyihalar</span>
-          </div>
-          <div class="stat-box">
-            <span class="s-val">14 ta</span>
-            <span class="s-lbl">Xalqaro dizayn mukofotlari</span>
-          </div>
-          <div class="stat-box">
-            <span class="s-val">100%</span>
-            <span class="s-lbl">Noyob mualliflik dizayni</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="design-card">
-          <div class="dc-tag">Eng so‘nggi keys</div>
-          <div class="dc-art">
-            <svg viewBox="0 0 160 120" width="130" height="96" fill="none">
-              <rect x="25" y="20" width="110" height="80" rx="10" fill="#18181b" stroke="#818cf8" stroke-width="2"/>
-              <circle cx="80" cy="55" r="22" fill="#6366f1" fill-opacity="0.3"/>
-              <path d="M70 55L78 63L92 48" stroke="#a5b4fc" stroke-width="2.5" stroke-linecap="round"/>
-              <rect x="40" y="85" width="40" height="6" rx="3" fill="#6366f1"/>
-              <rect x="88" y="85" width="30" height="6" rx="3" fill="#4f46e5"/>
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="studio-badge">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
             </svg>
+            <span>Toshkentdagi raqamli dizayn studiyasi</span>
           </div>
-          <div class="dc-info">
-            <span class="dc-cat">Fintech Mobile App</span>
-            <h3>PayPro — Yangi avlod to‘lov ilovasi</h3>
-            <p>To‘liq dizayn tizimi, 40+ ekranlar va interaktiv mikroanimatsiyalar.</p>
-            <div class="dc-footer">
-              <span class="dc-badge">UI/UX Keys</span>
-              <a href="#loyiha" class="dc-link">Batafsil ko‘rish →</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- STUDIYA HAQIDA -->
-  <section class="section bg-dark-subtle" id="studiya">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Yondashuvimiz</span>
-        <h2 class="section-title">Noldan boshlab mukammallikkacha</h2>
-        <p class="section-desc">Biz faqat chiroyli rasm chizmaymiz — biznesingiz maqsadlariga xizmat qiladigan vosita yaratamiz.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feat-box">
-          <div class="fb-icon">🎯</div>
-          <h3>Foydalanuvchi tajribasi (UX)</h3>
-          <p>Mijozlaringiz xaridni oson va tushunarli tarzda amalga oshirishi uchun chuqur tadqiqotlar o‘tkazamiz.</p>
-        </div>
-        <div class="feat-box">
-          <div class="fb-icon">🎨</div>
-          <h3>Zamonaviy estetika (UI)</h3>
-          <p>Trenddagi tipografika, nafis ranglar gammasi va e‘tiborni tortuvchi dinamik kompozitsiyalar.</p>
-        </div>
-        <div class="feat-box">
-          <div class="fb-icon">⚙️</div>
-          <h3>Dasturchilar uchun qulay</h3>
-          <p>Figma fayllari toza komponentlar, Auto-layout va batafsil UI-kit bilan topshiriladi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- XIZMATLAR -->
-  <section class="section" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Yo‘nalishlar</span>
-        <h2 class="section-title">Studiya ko‘rsatadigan dizayn xizmatlari</h2>
-        <p class="section-desc">Brendingizning barcha raqamli ehtiyojlari uchun kompleks yechimlar.</p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="sc-num">01</div>
-          <h3>Brending va Identika</h3>
-          <p>Logotip, korporativ ranglar, shriftlar, brandbook va reklama materiallari uchun yagona uslub.</p>
-        </div>
-
-        <div class="service-card">
-          <div class="sc-num">02</div>
-          <h3>Veb-saytlar dizayni</h3>
-          <p>Lending, korporativ saytlar va onlayn do‘konlar uchun konversiyasi yuqori zamonaviy maketlar.</p>
-        </div>
-
-        <div class="service-card">
-          <div class="sc-num">03</div>
-          <h3>Mobil ilovalar (iOS / Android)</h3>
-          <p>Intuitiv boshqaruvga ega, qulay va foydalanuvchini o‘ziga bog‘lovchi mobil ilovalar interfeysi.</p>
-        </div>
-
-        <div class="service-card">
-          <div class="sc-num">04</div>
-          <h3>Dizayn tizimlari (Design System)</h3>
-          <p>Katta mahsulotlar uchun qayta ishlatiluvchi komponentlar kutubxonasi va qoidalar to‘plami.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PORTFOLIO / ISHLAR -->
-  <section class="section bg-dark-subtle" id="portfolio">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Portfolio</span>
-        <h2 class="section-title">Tanlangan muvaffaqiyatli loyihalarimiz</h2>
-        <p class="section-desc">Har bir loyiha o‘ziga xos xarakter va uslubga ega.</p>
-      </div>
-
-      <div class="works-grid">
-        <!-- Work 1 -->
-        <div class="work-card">
-          <div class="wc-thumb thumb-purple">
-            <span class="wc-symbol">⚡</span>
-          </div>
-          <div class="wc-body">
-            <span class="wc-tag">Brending & Veb</span>
-            <h3>HyperCharge — Elektr zaryad stansiyalari</h3>
-            <p>Mobil ilova va Toshkent bo‘ylab zaryadlash terminallari brendingi.</p>
-          </div>
-        </div>
-
-        <!-- Work 2 -->
-        <div class="work-card">
-          <div class="wc-thumb thumb-blue">
-            <span class="wc-symbol">🌐</span>
-          </div>
-          <div class="wc-body">
-            <span class="wc-tag">SaaS Platforma</span>
-            <h3>CloudLogist — Yuk tashish boshqaruvi</h3>
-            <p>Katta logistika operatorlari uchun murakkab dashboard UI/UX arxitekturasi.</p>
-          </div>
-        </div>
-
-        <!-- Work 3 -->
-        <div class="work-card">
-          <div class="wc-thumb thumb-green">
-            <span class="wc-symbol">🌿</span>
-          </div>
-          <div class="wc-body">
-            <span class="wc-tag">E-commerce</span>
-            <h3>Aura Botanics — Premium parfyumeriya</h3>
-            <p>Hashamatli onlayn do‘kon va qadoqlar mualliflik dizayni.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- JARAYON -->
-  <section class="section" id="jarayon">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Hamkorlik tartibi</span>
-        <h2 class="section-title">G‘oyadan tayyor mahsulotgacha</h2>
-        <p class="section-desc">Har bir qadamda mijoz bilan doimiy aloqa va sinovlar.</p>
-      </div>
-
-      <div class="process-grid">
-        <div class="proc-step">
-          <div class="ps-num">1</div>
-          <h3>Brif va tahlil</h3>
-          <p>Bozor, raqobatchilar va maqsadli auditoriya talablarini chuqur o‘rganamiz.</p>
-        </div>
-        <div class="proc-step">
-          <div class="ps-num">2</div>
-          <h3>Prototip (Wireframe)</h3>
-          <p>Mantiqiy tuzilma, sahifalar ierarxiyasi va dastlabki eskizlarni chizamiz.</p>
-        </div>
-        <div class="proc-step">
-          <div class="ps-num">3</div>
-          <h3>Vizual UI dizayn</h3>
-          <p>Ranglar, shriftlar va animatsiyalar bilan to‘liq ko‘rinishni shakllantiramiz.</p>
-        </div>
-        <div class="proc-step">
-          <div class="ps-num">4</div>
-          <h3>Topshirish va qo‘llash</h3>
-          <p>Dasturchilarga toza fayllarni topshirib, loyiha ishga tushguncha kuzatib boramiz.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-dark-subtle" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlarimiz</span>
-        <h2 class="section-title">Biz bilan ishlagan startaplar fikri</h2>
-        <p class="section-desc">Kreativ hamkorlik va yuqori natijalar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Zero Design jamoasi ilovamiz foydalanuvchilari uchun hayratlanarli darajada qulay interfeys yaratib berdi. Birinchi haftadayoq ijobiy baholar yog‘ilib ketdi."</p>
-          <div class="rev-author">
-            <strong>Alibek Narzullayev</strong>
-            <span>PayPro startapi hammuassisi</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Kompaniyamiz rebrendingini aynan ularga ishondik. Yangi logotip va veb-sayt biznesimiz obro‘sini bir necha barobar oshirdi. Ishlash madaniyati juda yuqori."</p>
-          <div class="rev-author">
-            <strong>Kamilla Shodiyeva</strong>
-            <span>HyperCharge marketing rahbari</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Barcha fayllar Figma'da shunday tartibli topshirildiki, dasturchilarimiz birorta ham savolsiz loyihani kodga aylantirishga kirishdi. Haqiqiy professionallar!"</p>
-          <div class="rev-author">
-            <strong>Sanjar Vohidov</strong>
-            <span>Texnik direktor, Toshkent</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LOYIHA BOSHLASH / FORMA -->
-  <section class="section" id="loyiha">
-    <div class="container">
-      <div class="project-box">
-        <div class="proj-info">
-          <span class="sub-title text-indigo-light">Hamkorlik</span>
-          <h2 class="proj-title">Yangi loyihangiz bormi? Keling, birga yaratamiz!</h2>
-          <p class="proj-desc">
-            Vazifangiz haqida qisqacha yozing. Biz 24 soat ichida loyiha rejasi va smetasini tayyorlab taqdim etamiz.
+          <h1 class="hero-title">Raqamli mahsulotlarga aniqlik va o‘ziga xos qiyofa beramiz</h1>
+          <p class="hero-desc">
+            Zero Design — biznes va yangi loyihalar uchun tushunarli interfeyslar, barqaror brend uslubi hamda tezkor veb-platformalar yaratuvchi mustaqil dizayn jamoasi.
           </p>
-          <div class="proj-contacts">
-            <p>📍 Toshkent sh., Mirzo Ulug‘bek tumani, Mustaqillik shoh ko‘chasi, 88-uy</p>
-            <p>📞 +998 71 200 48 48</p>
-            <p>✉️ hello@zerodesign-namuna.uz</p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary btn-lg">
+              <span>Tanlangan ishlarni ko‘rish</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#loyiha" class="btn btn-outline btn-lg">Loyihani muhokama qilish</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="s-val">60+</span>
+              <span class="s-lbl">Yakunlangan loyihalar</span>
+            </div>
+            <div class="stat-box">
+              <span class="s-val">14 ta</span>
+              <span class="s-lbl">Soha e’tiroflari</span>
+            </div>
+            <div class="stat-box">
+              <span class="s-val">7 yil</span>
+              <span class="s-lbl">Amaliy tajriba</span>
+            </div>
           </div>
         </div>
 
-        <div class="proj-form-container">
-          <form class="project-form" action="#loyiha" method="get">
-            <div class="form-group">
-              <label for="zd-name">Ismingiz</label>
-              <input type="text" id="zd-name" placeholder="Masalan: Behruz" required>
+        <div class="hero-visual">
+          <article class="design-card">
+            <div class="dc-header">
+              <span class="dc-tag">So‘nggi loyiha</span>
+              <span class="dc-year">2026</span>
             </div>
-            <div class="form-group">
-              <label for="zd-phone">Telefon yoki Telegram</label>
-              <input type="text" id="zd-phone" placeholder="+998 90 123 45 67 yoki @username" required>
+
+            <div class="dc-art" aria-hidden="true">
+              <svg viewBox="0 0 320 200" width="100%" height="auto" fill="none">
+                <rect x="8" y="8" width="304" height="184" rx="14" fill="#F2EFE9" stroke="#DDD6CA" stroke-width="1.5"/>
+                <rect x="24" y="24" width="150" height="152" rx="12" fill="#FFFFFF" stroke="#DDD6CA" stroke-width="1.25"/>
+                <rect x="38" y="38" width="60" height="8" rx="4" fill="#161615"/>
+                <rect x="38" y="52" width="90" height="6" rx="3" fill="#B8B1A5"/>
+                <rect x="38" y="70" width="122" height="50" rx="8" fill="#161615"/>
+                <rect x="48" y="82" width="46" height="6" rx="3" fill="#8C877E"/>
+                <rect x="48" y="96" width="76" height="10" rx="4" fill="#FFFFFF"/>
+                <circle cx="142" cy="86" r="8" fill="#D44827"/>
+                <rect x="38" y="132" width="56" height="28" rx="6" fill="#F7F5F0" stroke="#DDD6CA"/>
+                <rect x="104" y="132" width="56" height="28" rx="6" fill="#D44827" fill-opacity="0.14" stroke="#D44827"/>
+                <rect x="190" y="24" width="106" height="72" rx="10" fill="#FFFFFF" stroke="#DDD6CA" stroke-width="1.25"/>
+                <path d="M204 76 L224 58 L244 66 L278 40" stroke="#D44827" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="278" cy="40" r="3.5" fill="#D44827"/>
+                <rect x="190" y="108" width="106" height="68" rx="10" fill="#FFFFFF" stroke="#DDD6CA" stroke-width="1.25"/>
+                <rect x="204" y="122" width="54" height="7" rx="3.5" fill="#161615"/>
+                <rect x="204" y="136" width="78" height="6" rx="3" fill="#CFC8BC"/>
+                <rect x="204" y="150" width="62" height="6" rx="3" fill="#CFC8BC"/>
+              </svg>
             </div>
-            <div class="form-group">
-              <label for="zd-type">Qanday xizmat kerak?</label>
-              <select id="zd-type">
-                <option value="uiux">Veb-sayt yoki Mobil ilova (UI/UX)</option>
-                <option value="branding">Brending va logotip</option>
-                <option value="complex">To‘liq noldan brend va ilova</option>
-                <option value="redesign">Mavjud mahsulotni qayta loyihalash</option>
-              </select>
+
+            <div class="dc-info">
+              <span class="dc-cat">Moliyaviy mobil ilova</span>
+              <h2>To‘lovchi — Kundalik to‘lovlar ilovasi</h2>
+              <p>To‘liq komponentlar tizimi, 42 ta ekran maketi va foydalanuvchi oqimlari.</p>
+              <div class="dc-footer">
+                <span class="dc-badge">Interfeys va brend</span>
+                <button type="button" class="dc-link" data-case-id="tolovchi">
+                  <span>Tafsilotlarni ochish</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </button>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="zd-msg">Loyiha haqida qisqacha</label>
-              <input type="text" id="zd-msg" placeholder="Maqsad, soha va muddatlar">
-            </div>
-            <button type="submit" class="btn btn-primary btn-block btn-lg">Loyihani yuborish</button>
-          </form>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- STUDIYA HAQIDA -->
+    <section class="section section-surface" id="studiya">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Yondashuvimiz</span>
+          <h2 class="section-title">G‘oyadan barqaror mahsulotgacha</h2>
+          <p class="section-desc">Biz shunchaki bezak chizmaymiz — mijozlaringiz kundalik vazifasini oson hal qiladigan va biznes natijasini oshiradigan tizim quramiz.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feat-box">
+            <div class="fb-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3>Tadqiqot va foydalanuvchi oqimi</h3>
+            <p>Mijozlaringiz xarid yoki buyurtmani ortiqcha qadamlarsiz yakunlashi uchun harakat yo‘llarini sinchiklab o‘rganamiz.</p>
+          </article>
+
+          <article class="feat-box">
+            <div class="fb-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <h3>Muvozanatli vizual uslub</h3>
+            <p>O‘qilishi yengil shriftlar, ko‘zni charchatmaydigan ranglar va aniq matn ierarxiyasi orqali ishonch uyg‘otamiz.</p>
+          </article>
+
+          <article class="feat-box">
+            <div class="fb-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </div>
+            <h3>Ishlab chiqishga tayyor fayllar</h3>
+            <p>Barcha maketlar tartibli komponentlar, moslashuvchan o‘lchamlar va dasturchilar uchun aniq yo‘riqnoma bilan topshiriladi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- XIZMATLAR -->
+    <section class="section" id="xizmatlar">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Yo‘nalishlar</span>
+          <h2 class="section-title">Studiya ko‘rsatadigan xizmatlar</h2>
+          <p class="section-desc">Biznesingiz bosqichiga mos, aniq muddat va natijaga yo‘naltirilgan dizayn yechimlari.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="sc-top">
+              <span class="sc-num">01</span>
+              <span class="sc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Brending va korporativ uslub</h3>
+            <p>Logotip, ranglar tizimi, shrift juftligi, qo‘llanma kitobi va bosma materiallar uchun yagona qiyofa.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="sc-top">
+              <span class="sc-num">02</span>
+              <span class="sc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Veb-saytlar va portallar</h3>
+            <p>Taqdimot sahifalari, kompaniya saytlari hamda onlayn savdo maydonlari uchun tezkor va tushunarli maketlar.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="sc-top">
+              <span class="sc-num">03</span>
+              <span class="sc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2"/>
+                  <line x1="12" y1="18" x2="12.01" y2="18"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Mobil ilovalar interfeysi</h3>
+            <p>Smartfon ekranlariga moslashgan, bir qo‘l bilan boshqarishga qulay va tushunarli ilova tuzilmasi.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="sc-top">
+              <span class="sc-num">04</span>
+              <span class="sc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 7V4h16v3"/>
+                  <path d="M9 20h6"/>
+                  <path d="M12 4v16"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Komponentlar va dizayn tizimi</h3>
+            <p>Katta jamoalar uchun qayta qo‘llaniladigan tugmalar, formalar va vizual qoidalar kutubxonasi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / ISHLAR -->
+    <section class="section section-surface" id="portfolio">
+      <div class="container">
+        <div class="section-header portfolio-header">
+          <div>
+            <span class="sub-title">Tanlangan ishlar</span>
+            <h2 class="section-title">Amalga oshirilgan loyihalar</h2>
+            <p class="section-desc">Har bir loyiha ortida bozor tahlili, foydalanuvchi sinovlari va biznes vazifasiga mos yechim turadi.</p>
+          </div>
+
+          <div class="portfolio-filters" role="tablist" aria-label="Loyiha yo‘nalishlari bo‘yicha saralash">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">Barchasi</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="branding">Brending</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="web">Veb-platforma</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="mobile">Mobil ilova</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ecommerce">Elektron tijorat</button>
+          </div>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- Work 1 -->
+          <article class="work-card" data-categories="branding mobile">
+            <div class="wc-thumb thumb-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="28" y="20" width="170" height="160" rx="12" fill="#FFFFFF" stroke="#E2D9CE"/>
+                <circle cx="80" cy="76" r="24" fill="#FDECE6" stroke="#D44827" stroke-width="2"/>
+                <path d="M83 62 L73 78 H82 L79 90 L89 74 H80 L83 62 Z" stroke="#D44827" stroke-width="1.75" stroke-linejoin="round"/>
+                <rect x="116" y="64" width="64" height="8" rx="4" fill="#161615"/>
+                <rect x="116" y="80" width="48" height="6" rx="3" fill="#B7AFA3"/>
+                <rect x="44" y="120" width="138" height="12" rx="6" fill="#EFEAE2"/>
+                <rect x="44" y="120" width="96" height="12" rx="6" fill="#D44827"/>
+                <rect x="44" y="144" width="70" height="18" rx="5" fill="#161615"/>
+                <rect x="214" y="36" width="98" height="128" rx="12" fill="#161615"/>
+                <circle cx="263" cy="82" r="20" stroke="#D44827" stroke-width="3" stroke-dasharray="90 35"/>
+                <rect x="232" y="118" width="62" height="7" rx="3.5" fill="#F7F5F0"/>
+                <rect x="242" y="132" width="42" height="5" rx="2.5" fill="#7D7970"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Brending va mobil ilova</span>
+                <span class="wc-year">2026</span>
+              </div>
+              <h3>Quvvat — Elektr quvvatlash tarmog‘i</h3>
+              <p>Toshkent va viloyatlardagi tezkor quvvatlash shoxobchalari uchun xarita, band qilish ilovasi va belgi tizimi.</p>
+              <button type="button" class="wc-btn" data-case-id="quvvat">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 2 -->
+          <article class="work-card" data-categories="web">
+            <div class="wc-thumb thumb-slate" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="24" y="22" width="292" height="156" rx="12" fill="#FFFFFF" stroke="#D7DFE7"/>
+                <rect x="24" y="22" width="64" height="156" rx="12" fill="#1E293B"/>
+                <rect x="38" y="42" width="36" height="8" rx="4" fill="#F8FAFC"/>
+                <rect x="38" y="64" width="32" height="5" rx="2.5" fill="#64748B"/>
+                <rect x="38" y="78" width="36" height="5" rx="2.5" fill="#94A3B8"/>
+                <rect x="38" y="92" width="28" height="5" rx="2.5" fill="#64748B"/>
+                <rect x="104" y="38" width="196" height="54" rx="8" fill="#F1F5F9"/>
+                <path d="M120 72 C150 48, 210 78, 280 50" stroke="#1D4ED8" stroke-width="2.25" stroke-linecap="round"/>
+                <circle cx="120" cy="72" r="4" fill="#1D4ED8"/>
+                <circle cx="280" cy="50" r="4" fill="#1D4ED8"/>
+                <rect x="104" y="106" width="92" height="54" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+                <rect x="116" y="120" width="50" height="7" rx="3.5" fill="#1E293B"/>
+                <rect x="116" y="135" width="66" height="6" rx="3" fill="#CBD5E1"/>
+                <rect x="208" y="106" width="92" height="54" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+                <rect x="220" y="120" width="44" height="7" rx="3.5" fill="#1D4ED8"/>
+                <rect x="220" y="135" width="64" height="6" rx="3" fill="#CBD5E1"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Veb-platforma</span>
+                <span class="wc-year">2025</span>
+              </div>
+              <h3>Yo‘lchi — Yuk tashish boshqaruv tizimi</h3>
+              <p>Logistika kompaniyalari uchun yuk mashinalarini kuzatish, hujjat aylanishi va hisobotlar boshqaruv paneli.</p>
+              <button type="button" class="wc-btn" data-case-id="yolchi">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 3 -->
+          <article class="work-card" data-categories="ecommerce branding">
+            <div class="wc-thumb thumb-sage" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="30" y="24" width="142" height="152" rx="12" fill="#FFFFFF" stroke="#D7E0D7"/>
+                <rect x="82" y="48" width="38" height="14" rx="3" fill="#214E3A"/>
+                <rect x="68" y="64" width="66" height="86" rx="10" fill="#E9F0EA" stroke="#214E3A" stroke-width="1.5"/>
+                <rect x="80" y="88" width="42" height="36" rx="4" fill="#FFFFFF"/>
+                <line x1="88" y1="102" x2="114" y2="102" stroke="#214E3A" stroke-width="2"/>
+                <line x1="92" y1="112" x2="110" y2="112" stroke="#85A190" stroke-width="1.5"/>
+                <rect x="188" y="24" width="122" height="70" rx="10" fill="#FFFFFF" stroke="#D7E0D7"/>
+                <rect x="202" y="42" width="62" height="8" rx="4" fill="#161615"/>
+                <rect x="202" y="58" width="90" height="6" rx="3" fill="#A6B7AC"/>
+                <rect x="202" y="70" width="54" height="6" rx="3" fill="#A6B7AC"/>
+                <rect x="188" y="106" width="122" height="70" rx="10" fill="#214E3A"/>
+                <rect x="204" y="124" width="70" height="8" rx="4" fill="#F7F5F0"/>
+                <rect x="204" y="142" width="88" height="16" rx="6" fill="#D44827"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Elektron tijorat</span>
+                <span class="wc-year">2025</span>
+              </div>
+              <h3>Sabo Botanika — Tabiiy parvarish do‘koni</h3>
+              <p>Mahalliy tabiiy kosmetika va atirlar brendi uchun qadoq dizayni hamda qulay onlayn xarid sahifasi.</p>
+              <button type="button" class="wc-btn" data-case-id="sabo">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 4 -->
+          <article class="work-card" data-categories="mobile">
+            <div class="wc-thumb thumb-charcoal" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="44" y="20" width="112" height="160" rx="16" fill="#FFFFFF" stroke="#D8D3C8"/>
+                <rect x="58" y="38" width="84" height="44" rx="8" fill="#161615"/>
+                <rect x="68" y="50" width="46" height="7" rx="3.5" fill="#F7F5F0"/>
+                <rect x="68" y="64" width="32" height="5" rx="2.5" fill="#D44827"/>
+                <rect x="58" y="94" width="38" height="32" rx="6" fill="#F4F0E8"/>
+                <rect x="104" y="94" width="38" height="32" rx="6" fill="#F4F0E8"/>
+                <rect x="58" y="136" width="84" height="24" rx="6" fill="#D44827"/>
+                <rect x="176" y="36" width="120" height="128" rx="12" fill="#FFFFFF" stroke="#D8D3C8"/>
+                <rect x="192" y="54" width="60" height="8" rx="4" fill="#161615"/>
+                <rect x="192" y="74" width="88" height="12" rx="4" fill="#EFEAE0"/>
+                <rect x="192" y="96" width="88" height="12" rx="4" fill="#EFEAE0"/>
+                <rect x="192" y="118" width="88" height="12" rx="4" fill="#EFEAE0"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Mobil ilova</span>
+                <span class="wc-year">2026</span>
+              </div>
+              <h3>To‘lovchi — Kundalik to‘lovlar ilovasi</h3>
+              <p>Tezkor o‘tkazmalar, kommunal to‘lovlar va xarajatlar hisobini jamlagan yengil moliyaviy ilova.</p>
+              <button type="button" class="wc-btn" data-case-id="tolovchi">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 5 -->
+          <article class="work-card" data-categories="branding web">
+            <div class="wc-thumb thumb-sand" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="30" y="24" width="280" height="152" rx="12" fill="#FFFFFF" stroke="#DED7CA"/>
+                <line x1="170" y1="24" x2="170" y2="176" stroke="#EAE4D9"/>
+                <line x1="30" y1="100" x2="310" y2="100" stroke="#EAE4D9"/>
+                <rect x="50" y="42" width="100" height="44" rx="4" fill="#161615"/>
+                <path d="M58 76 L80 54 L98 68 L120 48 L142 76" stroke="#D44827" stroke-width="2" fill="none"/>
+                <rect x="190" y="44" width="84" height="10" rx="4" fill="#161615"/>
+                <rect x="190" y="62" width="100" height="6" rx="3" fill="#B5AEA2"/>
+                <rect x="190" y="74" width="70" height="6" rx="3" fill="#B5AEA2"/>
+                <rect x="50" y="116" width="100" height="10" rx="4" fill="#161615"/>
+                <rect x="50" y="134" width="82" height="6" rx="3" fill="#B5AEA2"/>
+                <rect x="190" y="116" width="46" height="42" rx="6" fill="#F2EFE8" stroke="#DED7CA"/>
+                <rect x="246" y="116" width="46" height="42" rx="6" fill="#D44827" fill-opacity="0.16" stroke="#D44827"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Brending va veb-sayt</span>
+                <span class="wc-year">2025</span>
+              </div>
+              <h3>Me’mor — Qurilish va loyihalash byurosi</h3>
+              <p>Turar-joy majmualari loyihalovchi byuro uchun minimalist korporativ sayt va loyihalar katalogi.</p>
+              <button type="button" class="wc-btn" data-case-id="memor">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Work 6 -->
+          <article class="work-card" data-categories="ecommerce mobile">
+            <div class="wc-thumb thumb-ochre" aria-hidden="true">
+              <svg viewBox="0 0 340 200" width="100%" height="100%" fill="none">
+                <rect x="34" y="24" width="124" height="152" rx="12" fill="#FFFFFF" stroke="#E2D8C8"/>
+                <rect x="52" y="42" width="88" height="84" rx="8" fill="#161615"/>
+                <circle cx="96" cy="84" r="22" stroke="#D44827" stroke-width="2"/>
+                <polygon points="91,75 106,84 91,93" fill="#FFFFFF"/>
+                <rect x="52" y="138" width="88" height="6" rx="3" fill="#E6DEC8"/>
+                <rect x="52" y="138" width="54" height="6" rx="3" fill="#D44827"/>
+                <rect x="52" y="152" width="56" height="7" rx="3.5" fill="#161615"/>
+                <rect x="174" y="24" width="132" height="152" rx="12" fill="#FFFFFF" stroke="#E2D8C8"/>
+                <rect x="190" y="42" width="44" height="58" rx="5" fill="#F4EDE2" stroke="#D9CEBC"/>
+                <rect x="246" y="42" width="44" height="58" rx="5" fill="#161615"/>
+                <rect x="190" y="114" width="100" height="8" rx="4" fill="#161615"/>
+                <rect x="190" y="130" width="82" height="6" rx="3" fill="#B5AC9C"/>
+                <rect x="190" y="146" width="60" height="14" rx="5" fill="#D44827"/>
+              </svg>
+            </div>
+            <div class="wc-body">
+              <div class="wc-meta">
+                <span class="wc-tag">Mobil ilova va katalog</span>
+                <span class="wc-year">2025</span>
+              </div>
+              <h3>Kitobxon — Audio va elektron kitoblar</h3>
+              <p>O‘zbek tilidagi kitoblarni o‘qish va tinglashga mo‘ljallangan obuna xizmati hamda pleyer interfeysi.</p>
+              <button type="button" class="wc-btn" data-case-id="kitobxon">
+                <span>Loyihani ko‘rish</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JARAYON -->
+    <section class="section" id="jarayon">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Ish tartibi</span>
+          <h2 class="section-title">To‘rt bosqichli shaffof jarayon</h2>
+          <p class="section-desc">Har hafta oraliq natijalarni ko‘rasiz va qaror qabul qilishda bevosita qatnashasiz.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="proc-step">
+            <div class="ps-num">01</div>
+            <h3>Brif va bozor tahlili</h3>
+            <p>Biznes maqsadi, raqobatchilar tajribasi va foydalanuvchilar ehtiyojini aniqlab olamiz.</p>
+          </article>
+          <article class="proc-step">
+            <div class="ps-num">02</div>
+            <h3>Tuzilma va chizma</h3>
+            <p>Barcha sahifalar mantiqiy ketma-ketligi va tugmalar joylashuvini qoralama ko‘rinishda tekshiramiz.</p>
+          </article>
+          <article class="proc-step">
+            <div class="ps-num">03</div>
+            <h3>Vizual bezak va harakat</h3>
+            <p>Tasdiqlangan tuzilmaga shriftlar, ranglar, rasmlar va silliq o‘tishlarni qo‘shamiz.</p>
+          </article>
+          <article class="proc-step">
+            <div class="ps-num">04</div>
+            <h3>Topshirish va kuzatuv</h3>
+            <p>Tayyor fayllarni dasturlash jamoasiga topshiramiz va sayt ishga tushguncha yordam beramiz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOYIHA HAJMI VA NARX HISOBLAGICHI -->
+    <section class="section section-surface" id="hisoblagich">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Dastlabki hisob</span>
+          <h2 class="section-title">Loyiha hajmi va muddatini chamalang</h2>
+          <p class="section-desc">Kerakli yo‘nalish va qo‘shimcha bosqichlarni belgilang — taxminiy muddat va byudjet darhol hisoblanadi.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="calc-group">
+              <span class="calc-label">1. Loyiha yo‘nalishini tanlang</span>
+              <div class="calc-options" id="calcServiceGroup" role="radiogroup" aria-label="Loyiha yo‘nalishi">
+                <button type="button" class="calc-pill is-active" role="radio" aria-checked="true" data-service="website">Veb-sayt dizayni</button>
+                <button type="button" class="calc-pill" role="radio" aria-checked="false" data-service="branding">Brending va uslub</button>
+                <button type="button" class="calc-pill" role="radio" aria-checked="false" data-service="mobile">Mobil ilova</button>
+                <button type="button" class="calc-pill" role="radio" aria-checked="false" data-service="complex">Kompleks yechim</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">2. Hajm darajasini belgilang</span>
+              <div class="calc-scale" id="calcScaleGroup" role="radiogroup" aria-label="Hajm darajasi">
+                <button type="button" class="scale-card" role="radio" aria-checked="false" data-scale="compact">
+                  <strong>Ixcham</strong>
+                  <span>1–5 sahifa yoki asosiy to‘plam</span>
+                </button>
+                <button type="button" class="scale-card is-active" role="radio" aria-checked="true" data-scale="standard">
+                  <strong>Standart</strong>
+                  <span>6–15 sahifa va to‘liq tizim</span>
+                </button>
+                <button type="button" class="scale-card" role="radio" aria-checked="false" data-scale="extended">
+                  <strong>Kengaytirilgan</strong>
+                  <span>15+ sahifa yoki murakkab portal</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">3. Qo‘shimcha xizmatlar</span>
+              <div class="calc-addons" id="calcAddonsGroup">
+                <label class="addon-check">
+                  <input type="checkbox" value="copywriting">
+                  <span class="addon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                  </span>
+                  <span class="addon-text">
+                    <strong>Matnlar va kontent tuzish</strong>
+                    <small>O‘zbek tilida tushunarli sarlavha va ta’riflar</small>
+                  </span>
+                </label>
+
+                <label class="addon-check">
+                  <input type="checkbox" value="prototype" checked>
+                  <span class="addon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                  </span>
+                  <span class="addon-text">
+                    <strong>Interaktiv prototip va sinov</strong>
+                    <small>Dasturlashdan oldin bosiladigan maketda tekshirish</small>
+                  </span>
+                </label>
+
+                <label class="addon-check">
+                  <input type="checkbox" value="supervision">
+                  <span class="addon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                  </span>
+                  <span class="addon-text">
+                    <strong>Ishga tushirishda mualliflik nazorati</strong>
+                    <small>Dasturchilar ishini yakuniy dizayn bilan solishtirish</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <div class="cs-header">
+              <span>Dastlabki hisob-kitob</span>
+              <button type="button" class="cs-reset" id="calcResetBtn">Tozalash</button>
+            </div>
+
+            <div class="cs-metrics">
+              <div class="cs-metric">
+                <span class="csm-label">Taxminiy qiymat</span>
+                <strong class="csm-val" id="calcPrice">18 – 24 mln so‘m</strong>
+              </div>
+              <div class="cs-metric">
+                <span class="csm-label">Taxminiy muddat</span>
+                <strong class="csm-val" id="calcDuration">3 – 4 hafta</strong>
+              </div>
+            </div>
+
+            <div class="cs-details">
+              <span class="csd-title">Natijada nimalar olasiz:</span>
+              <ul class="csd-list" id="calcDeliverables">
+                <li>Bozor va raqobatchilar tahlili</li>
+                <li>Moslashuvchan kompyuter va telefon maketlari</li>
+                <li>Interaktiv bosiladigan prototip</li>
+                <li>Dasturchilar uchun tartibli komponentlar</li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block btn-lg" id="applyEstimateBtn">
+              Ushbu hisob bilan ariza qoldirish
+            </button>
+            <p class="cs-note">Yakuniy narx vazifalar ro‘yxati kelishilgandan so‘ng aniqlashtiriladi.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIKRLAR -->
+    <section class="section" id="fikrlar">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Mijozlarimiz fikri</span>
+          <h2 class="section-title">Hamkorlarimiz biz haqimizda</h2>
+          <p class="section-desc">O‘zaro ishonchga asoslangan hamkorlik va amaliy natijalar.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="rev-card">
+            <div class="stars" aria-label="Besh yulduzli baho">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rev-text">“Zero Design jamoasi ilovamiz foydalanuvchilari uchun juda tushunarli interfeys yaratib berdi. Yangilangan versiya chiqqan birinchi haftadayoq to‘lovlar soni sezilarli oshdi.”</p>
+            <div class="rev-author">
+              <strong>Alibek Narzullayev</strong>
+              <span>To‘lovchi ilovasi hammuassisi</span>
+            </div>
+          </article>
+
+          <article class="rev-card">
+            <div class="stars" aria-label="Besh yulduzli baho">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rev-text">“Kompaniyamizning yangi brend uslubini aynan ularga ishondik. Logotip va mobil ilova bir-birini to‘ldirib turadi, har bir uchrashuv aniq reja asosida o‘tdi.”</p>
+            <div class="rev-author">
+              <strong>Kamilla Shodiyeva</strong>
+              <span>Quvvat tarmog‘i marketing rahbari</span>
+            </div>
+          </article>
+
+          <article class="rev-card">
+            <div class="stars" aria-label="Besh yulduzli baho">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rev-text">“Barcha maketlar shu qadar tartibli topshirildiki, dasturchilarimiz ortiqcha savolsiz kod yozishga kirishdi. Murakkab logistika jadvallarini juda sodda yechishdi.”</p>
+            <div class="rev-author">
+              <strong>Sanjar Vohidov</strong>
+              <span>Yo‘lchi texnik direktori</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOYIHA BOSHLASH / FORMA -->
+    <section class="section section-surface" id="loyiha">
+      <div class="container">
+        <div class="project-box">
+          <div class="proj-info">
+            <span class="sub-title">Hamkorlik</span>
+            <h2 class="proj-title">Yangi loyihangiz bormi? Keling, muhokama qilamiz</h2>
+            <p class="proj-desc">
+              Vazifangiz haqida qisqacha yozib qoldiring. Ish kunlari 24 soat ichida dastlabki taklif va ish rejasini tayyorlab yuboramiz.
+            </p>
+            <ul class="proj-contacts">
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Toshkent sh., Mirzo Ulug‘bek tumani, Mustaqillik shoh ko‘chasi, 88-uy</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>+998 71 200 48 48</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span>aloqa@zerodesign-namuna.uz</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="proj-form-container">
+            <form class="project-form" id="projectForm" novalidate>
+              <div class="form-group">
+                <label for="zd-name">Ismingiz <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="zd-name" name="name" placeholder="Masalan: Behruz" autocomplete="name" required>
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="zd-phone">Telefon raqami yoki Telegram <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="zd-phone" name="contact" placeholder="+998 90 123 45 67 yoki @foydalanuvchi" autocomplete="tel" required>
+                <span class="field-error" id="err-phone" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="zd-type">Qanday xizmat kerak?</label>
+                <select id="zd-type" name="service">
+                  <option value="website">Veb-sayt dizayni</option>
+                  <option value="mobile">Mobil ilova interfeysi</option>
+                  <option value="branding">Brending va logotip</option>
+                  <option value="complex">Kompleks brend va raqamli mahsulot</option>
+                  <option value="redesign">Mavjud mahsulotni yangilash</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="zd-msg">Loyiha haqida qisqacha <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="zd-msg" name="message" rows="3" placeholder="Maqsad, faoliyat sohasi va kutilayotgan muddatlar"></textarea>
+                <span class="field-error" id="err-msg" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">Arizani yuborish</button>
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="fs-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <h3>Arizangiz muvaffaqiyatli qabul qilindi</h3>
+              <p id="formSuccessText">Rahmat! Mutaxassisimiz tez orada siz bilan bog‘lanadi.</p>
+              <button type="button" class="btn btn-outline" id="newInquiryBtn">Yana ariza yuborish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-circle">0</span>
-            <span class="logo-name text-white">ZERO<span>DESIGN</span></span>
-          </div>
+          <a href="#top" class="logo">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="4"/>
+                <circle cx="12" cy="12" r="4.5"/>
+              </svg>
+            </span>
+            <span class="logo-name text-white">Zero <span>Design</span></span>
+          </a>
           <p class="brand-text">
-            O‘zbekiston va xalqaro startaplar uchun zamonaviy raqamli dizayn studiyasi.
+            O‘zbekiston va mintaqadagi kompaniyalar uchun raqamli mahsulotlar va brend uslubi yaratuvchi dizayn studiyasi.
           </p>
         </div>
 
         <div class="footer-col">
           <h4>Xizmatlar</h4>
           <ul>
-            <li><a href="#xizmatlar">Brending</a></li>
-            <li><a href="#xizmatlar">Veb-saytlar</a></li>
+            <li><a href="#xizmatlar">Brending va uslub</a></li>
+            <li><a href="#xizmatlar">Veb-saytlar dizayni</a></li>
             <li><a href="#xizmatlar">Mobil ilovalar</a></li>
             <li><a href="#xizmatlar">Dizayn tizimlari</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Navigatsiya</h4>
+          <h4>Bo‘limlar</h4>
           <ul>
             <li><a href="#studiya">Studiya haqida</a></li>
             <li><a href="#portfolio">Tanlangan ishlar</a></li>
             <li><a href="#jarayon">Ishlash jarayoni</a></li>
-            <li><a href="#fikrlar">Mijozlar fikri</a></li>
+            <li><a href="#hisoblagich">Narx hisoblagichi</a></li>
           </ul>
         </div>
 
@@ -364,17 +843,76 @@
           <h4>Aloqa</h4>
           <p>Toshkent sh., Mustaqillik shoh ko‘chasi, 88-uy</p>
           <p>+998 71 200 48 48</p>
-          <p>hello@zerodesign-namuna.uz</p>
+          <p>aloqa@zerodesign-namuna.uz</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 Zero Design Studio. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
+        <p>&copy; 2026 Zero Design studiyasi. Barcha huquqlar himoyalangan.</p>
+        <p class="demo-notice">Namuna sifatida tayyorlangan dizayn loyihasi</p>
       </div>
     </div>
   </footer>
 
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-cat" id="modalCategory"></span>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Oynani yopish">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <div class="mm-item">
+            <span>Mijoz</span>
+            <strong id="modalClient"></strong>
+          </div>
+          <div class="mm-item">
+            <span>Muddat</span>
+            <strong id="modalDuration"></strong>
+          </div>
+          <div class="mm-item">
+            <span>Asosiy natija</span>
+            <strong id="modalResult"></strong>
+          </div>
+        </div>
+
+        <div class="modal-columns">
+          <div>
+            <h3>Vazifa</h3>
+            <p id="modalChallenge"></p>
+          </div>
+          <div>
+            <h3>Yechim</h3>
+            <p id="modalSolution"></p>
+          </div>
+        </div>
+
+        <div class="modal-deliverables">
+          <h3>Topshirilgan ishlar</h3>
+          <ul id="modalDeliverables"></ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" id="modalSecondaryClose">Yopish</button>
+        <button type="button" class="btn btn-primary" id="modalOrderBtn">Shu kabi loyiha buyurtma qilish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
-
