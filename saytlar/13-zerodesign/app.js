@@ -68,15 +68,15 @@
   const CASE_STUDIES = {
     quvvat: {
       category: 'Brending va mobil ilova',
-      title: 'Quvvat — Elektr quvvatlash tarmog‘i',
+      title: 'Quvvat — Elektr quvvatlash tarmogʻi',
       client: 'Quvvat Energy',
       duration: '6 hafta',
       result: '+44% faol haydovchilar',
       serviceValue: 'mobile',
       challenge:
-        'Haydovchilar bo‘sh quvvatlash nuqtasini topish va to‘lovni tez amalga oshirishda bir nechta murakkab bosqichlardan o‘tishga majbur bo‘layotgan edi.',
+        'Haydovchilar boʻsh quvvatlash nuqtasini topish va toʻlovni tez amalga oshirishda bir nechta murakkab bosqichlardan oʻtishga majbur boʻlayotgan edi.',
       solution:
-        'Xarita va zaxira qilish oqimini uchta qadamga qisqartirdik, shoxobchalar bandligini real vaqt rang belgisi bilan ko‘rsatdik va yagona brend belgisini yaratdik.',
+        'Xarita va zaxira qilish oqimini uchta qadamga qisqartirdik, shoxobchalar bandligini real vaqt rang belgisi bilan koʻrsatdik va yagona brend belgisini yaratdik.',
       deliverables: [
         'Logotip va rang tizimi',
         'iOS va Android ilova maketlari',
@@ -86,51 +86,51 @@
     },
     yolchi: {
       category: 'Veb-platforma',
-      title: 'Yo‘lchi — Yuk tashish boshqaruv tizimi',
-      client: 'Yo‘lchi Logistika',
+      title: 'Yoʻlchi — Yuk tashish boshqaruv tizimi',
+      client: 'Yoʻlchi Logistika',
       duration: '7 hafta',
       result: 'Hujjat rasmiylashtirish 2 barobar tezlashdi',
       serviceValue: 'website',
       challenge:
-        'Dispetcherlar katta jadvallar orasida kerakli reys va yuk holatini topishga ko‘p vaqt sarflab, xatolarga yo‘l qo‘yayotgan edi.',
+        'Dispetcherlar katta jadvallar orasida kerakli reys va yuk holatini topishga koʻp vaqt sarflab, xatolarga yoʻl qoʻyayotgan edi.',
       solution:
-        'Asosiy ekranni uchta ustuvor bo‘limga ajratdik, tezkor qidiruv va holat belgilari tizimini joriy qilib, barcha jadvallarni bitta ko‘rinishga keltirdik.',
+        'Asosiy ekranni uchta ustuvor boʻlimga ajratdik, tezkor qidiruv va holat belgilari tizimini joriy qilib, barcha jadvallarni bitta koʻrinishga keltirdik.',
       deliverables: [
         'Foydalanuvchi rollari xaritasi',
         'Boshqaruv paneli maketlari',
         'Hisobotlar va jadval tuzilmasi',
-        'Dasturchilar uchun qo‘llanma'
+        'Dasturchilar uchun qoʻllanma'
       ]
     },
     sabo: {
       category: 'Elektron tijorat',
-      title: 'Sabo Botanika — Tabiiy parvarish do‘koni',
+      title: 'Sabo Botanika — Tabiiy parvarish doʻkoni',
       client: 'Sabo Botanika',
       duration: '5 hafta',
       result: '+38% onlayn savdo ulushi',
       serviceValue: 'branding',
       challenge:
-        'Mahsulotlar tabiiy tarkibi va hashamatli ko‘rinishi onlayn katalogda yetarlicha ochib berilmagan, buyurtma sahifasi esa cho‘zilib ketgan edi.',
+        'Mahsulotlar tabiiy tarkibi va hashamatli koʻrinishi onlayn katalogda yetarlicha ochib berilmagan, buyurtma sahifasi esa choʻzilib ketgan edi.',
       solution:
         'Yumshoq tabiiy ranglar va yirik mahsulot tasvirlari bilan katalog yaratdik, savatcha va yetkazib berish tanlovini bitta ixcham oynaga jamladik.',
       deliverables: [
         'Qadoq va yorliq dizayni',
-        'Onlayn do‘kon veb-maketlari',
-        'Mobil xarid ko‘rinishi',
+        'Onlayn doʻkon veb-maketlari',
+        'Mobil xarid koʻrinishi',
         'Ijtimoiy tarmoq shablonlari'
       ]
     },
     tolovchi: {
       category: 'Moliyaviy mobil ilova',
-      title: 'To‘lovchi — Kundalik to‘lovlar ilovasi',
-      client: 'To‘lovchi MChJ',
+      title: 'Toʻlovchi — Kundalik toʻlovlar ilovasi',
+      client: 'Toʻlovchi MChJ',
       duration: '8 hafta',
-      result: 'O‘tkazma vaqti 12 soniyagacha qisqardi',
+      result: 'Oʻtkazma vaqti 12 soniyagacha qisqardi',
       serviceValue: 'mobile',
       challenge:
-        'Foydalanuvchilar ko‘p ishlatadigan kommunal va karta o‘tkazmalari menyular ichida yashiringan, bosh ekran esa ortiqcha bannerlar bilan to‘lgan edi.',
+        'Foydalanuvchilar koʻp ishlatadigan kommunal va karta oʻtkazmalari menyular ichida yashiringan, bosh ekran esa ortiqcha bannerlar bilan toʻlgan edi.',
       solution:
-        'Eng ko‘p ishlatiladigan amallarni bosh ekranning yuqori qismiga chiqardik, xarajatlar tahlilini tushunarli grafiklar bilan boyitdik.',
+        'Eng koʻp ishlatiladigan amallarni bosh ekranning yuqori qismiga chiqardik, xarajatlar tahlilini tushunarli grafiklar bilan boyitdik.',
       deliverables: [
         '42 ta mobil ekran maketi',
         'Interaktiv bosiladigan prototip',
@@ -140,17 +140,17 @@
     },
     memor: {
       category: 'Brending va veb-sayt',
-      title: 'Me’mor — Qurilish va loyihalash byurosi',
-      client: 'Me’mor Byuro',
+      title: 'Meʼmor — Qurilish va loyihalash byurosi',
+      client: 'Meʼmor Byuro',
       duration: '4 hafta',
-      result: '2.3 barobar ko‘proq loyiha so‘rovlari',
+      result: '2.3 barobar koʻproq loyiha soʻrovlari',
       serviceValue: 'website',
       challenge:
-        'Byuroning yirik me’moriy ishlari eski saytda sifatsiz ko‘rinar, mijozlar loyiha chizmalari va qavat rejalarini qulay ko‘ra olmas edi.',
+        'Byuroning yirik meʼmoriy ishlari eski saytda sifatsiz koʻrinar, mijozlar loyiha chizmalari va qavat rejalarini qulay koʻra olmas edi.',
       solution:
-        'Keng bo‘shliqlar, aniq panjara va qavat rejalarini solishtirish blokiga ega taqdimot saytini hamda bosma katalog uslubini ishlab chiqdik.',
+        'Keng boʻshliqlar, aniq panjara va qavat rejalarini solishtirish blokiga ega taqdimot saytini hamda bosma katalog uslubini ishlab chiqdik.',
       deliverables: [
-        'Korporativ uslub qo‘llanmasi',
+        'Korporativ uslub qoʻllanmasi',
         'Kompaniya veb-sayti dizayni',
         'Loyiha taqdimot katalogi',
         'Bosma materiallar maketi'
@@ -164,14 +164,14 @@
       result: 'Kunlik tinglash davomiyligi +52%',
       serviceValue: 'mobile',
       challenge:
-        'O‘quvchilar matn o‘lchamini sozlash va audio pleyerda boblar orasida o‘tishda qiynalayotgan edi.',
+        'Oʻquvchilar matn oʻlchamini sozlash va audio pleyerda boblar orasida oʻtishda qiynalayotgan edi.',
       solution:
-        'O‘qish va tinglash rejimlarini bitta tugma bilan almashtirish imkonini yaratdik, tungi o‘qish uchun ko‘zni asraydigan rang tartibini qo‘shdik.',
+        'Oʻqish va tinglash rejimlarini bitta tugma bilan almashtirish imkonini yaratdik, tungi oʻqish uchun koʻzni asraydigan rang tartibini qoʻshdik.',
       deliverables: [
         'Mobil ilova interfeysi',
-        'Audio pleyer va o‘quvchi oynasi',
+        'Audio pleyer va oʻquvchi oynasi',
         'Obuna sahifasi dizayni',
-        'Veb-katalog ko‘rinishi'
+        'Veb-katalog koʻrinishi'
       ]
     }
   };
@@ -275,7 +275,7 @@
       deliverables: [
         'Logotip va belgilar majmuasi',
         'Ranglar va shriftlar qoidasi',
-        'Brend qo‘llanmasi va bosma maketlar'
+        'Brend qoʻllanmasi va bosma maketlar'
       ]
     },
     mobile: {
@@ -285,7 +285,7 @@
       weeksMin: 3,
       weeksMax: 5,
       deliverables: [
-        'Foydalanuvchi harakat yo‘llari xaritasi',
+        'Foydalanuvchi harakat yoʻllari xaritasi',
         'iOS va Android ekran maketlari',
         'Holatlar va tugmalar tizimi'
       ]
@@ -297,7 +297,7 @@
       weeksMin: 5,
       weeksMax: 7,
       deliverables: [
-        'To‘liq brend uslubi va logotip',
+        'Toʻliq brend uslubi va logotip',
         'Veb-sayt va mobil ilova interfeysi',
         'Yagona dizayn tizimi kutubxonasi'
       ]
@@ -311,7 +311,7 @@
   };
 
   const ADDON_CONFIG = {
-    copywriting: { label: 'O‘zbek tilida matn va sarlavhalar', price: 3, weeks: 1 },
+    copywriting: { label: 'Oʻzbek tilida matn va sarlavhalar', price: 3, weeks: 1 },
     prototype: { label: 'Interaktiv bosiladigan prototip', price: 2, weeks: 0 },
     supervision: { label: 'Ishga tushirishda mualliflik nazorati', price: 4, weeks: 1 }
   };
@@ -355,7 +355,7 @@
     });
 
     if (calcPriceEl) {
-      calcPriceEl.textContent = priceMin + ' – ' + priceMax + ' mln so‘m';
+      calcPriceEl.textContent = priceMin + ' – ' + priceMax + ' mln soʻm';
     }
     if (calcDurationEl) {
       calcDurationEl.textContent = weeksMin + ' – ' + weeksMax + ' hafta';
@@ -515,7 +515,7 @@
     projectForm.addEventListener('submit', function (event) {
       event.preventDefault();
       if (!validateForm()) {
-        showToast('Iltimos, ajratilgan maydonlarni to‘g‘ri to‘ldiring.');
+        showToast('Iltimos, ajratilgan maydonlarni toʻgʻri toʻldiring.');
         return;
       }
 
@@ -530,7 +530,7 @@
             clientName +
             '! "' +
             selectedText +
-            '" yo‘nalishi bo‘yicha arizangiz qabul qilindi. 24 soat ichida aloqaga chiqamiz.';
+            '" yoʻnalishi boʻyicha arizangiz qabul qilindi. 24 soat ichida aloqaga chiqamiz.';
         }
         formSuccess.hidden = false;
       }
@@ -573,7 +573,7 @@
           SERVICE_CONFIG[calcState.service].label +
           ', hajm: ' +
           scaleLabel +
-          (addonNames ? ', qo‘shimcha: ' + addonNames : '') +
+          (addonNames ? ', qoʻshimcha: ' + addonNames : '') +
           '. Taxminiy byudjet: ' +
           priceStr +
           ' (' +
@@ -589,7 +589,7 @@
       setTimeout(function () {
         if (nameInput) nameInput.focus();
       }, 350);
-      showToast('Hisob natijasi ariza maydoniga o‘tkazildi.');
+      showToast('Hisob natijasi ariza maydoniga oʻtkazildi.');
     });
   }
 
@@ -620,6 +620,6 @@
     });
   }
 
-  /* Boshlang‘ich hisobni chiqarish */
+  /* Boshlangʻich hisobni chiqarish */
   updateCalculator();
 })();
