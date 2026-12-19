@@ -7,3 +7,4 @@ package.json
 package-lock.json
 *.js
 .vercel
+.env*

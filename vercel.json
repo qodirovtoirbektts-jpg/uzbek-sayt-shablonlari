@@ -1,0 +1,89 @@
+{
+  "redirects": [
+    {
+      "source": "/saytlar/01-grover/:path*",
+      "destination": "https://toxa-grover.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/02-primecrm/:path*",
+      "destination": "https://toxa-primecrm.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/03-uromed/:path*",
+      "destination": "https://toxa-uromed.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/04-mrbyt/:path*",
+      "destination": "https://toxa-mrbyt.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/05-dlex/:path*",
+      "destination": "https://toxa-dlex.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/06-crisp/:path*",
+      "destination": "https://toxa-crisp.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/07-beautyness/:path*",
+      "destination": "https://toxa-beautyness.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/08-bankhotel/:path*",
+      "destination": "https://toxa-bankhotel.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/09-organick/:path*",
+      "destination": "https://toxa-organick.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/10-finsweet/:path*",
+      "destination": "https://toxa-finsweet.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/11-rayalpark/:path*",
+      "destination": "https://toxa-rayalpark.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/12-rogerhaus/:path*",
+      "destination": "https://toxa-rogerhaus.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/13-zerodesign/:path*",
+      "destination": "https://toxa-zerodesign.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/14-novaarchitects/:path*",
+      "destination": "https://toxa-novaarchitects.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/15-swipe/:path*",
+      "destination": "https://toxa-swipe.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/16-greenshop/:path*",
+      "destination": "https://toxa-greenshop.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/saytlar/17-cleaningx/:path*",
+      "destination": "https://toxa-cleaningx.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
